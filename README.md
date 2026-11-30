@@ -1,5 +1,7 @@
 # 大盘云图 - A股热力图｜实时板块涨跌一览
 
+[![大盘云图 - 上帝视角，一览无余](https://laojuelv.com/tu/og-image.png)](https://laojuelv.com/tu)
+
 **大盘云图**是一款免费的 A 股市场热力图工具，由 [老倔驴](https://laojuelv.com) 出品。
 
 👉 **在线使用（免注册、免登录）：https://laojuelv.com/tu**
