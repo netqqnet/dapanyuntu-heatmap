@@ -1,11 +1,11 @@
 # 大盘云图 - A股热力图｜实时板块涨跌一览
 
-[![大盘云图 - 上帝视角，一览无余](https://laojuelv.com/tu/og-image.png)](https://laojuelv.com/tu)
+[![大盘云图 - 上帝视角，一览无余](https://dpyt.org/og-image.png)](https://dpyt.org)
 
 **大盘云图**是一款免费的 A 股市场热力图工具，由 [老倔驴](https://laojuelv.com) 出品。
 
-👉 **在线使用（免注册、免登录）：https://laojuelv.com/tu**
-📖 怎么看教程：https://laojuelv.com/tu/guide
+👉 **在线使用（免注册、免登录）：https://dpyt.org**
+📖 怎么看教程：https://dpyt.org/guide
 
 打开 10 秒，看清今天的市场长什么样：哪个板块在涨、哪个板块在跌，是权重在拉指数，还是大部分股票真的在涨。
 
@@ -19,10 +19,11 @@
 
 | 市场 | 地址 | 说明 |
 |---|---|---|
-| A 股全市场 | https://laojuelv.com/tu | 默认视图，沪深京全部 A 股按行业板块展示 |
-| ETF | https://laojuelv.com/tu/a/etf | 股票型 ETF，按规模排列，可按溢价率看颜色 |
-| 可转债 | https://laojuelv.com/tu/a/cb | 按价格区分组，带转股溢价率 |
-| 港股 | https://laojuelv.com/tu/hk | 港股全市场热力图 |
+| A 股全市场 | https://dpyt.org/a/all | 默认视图，沪深京全部 A 股按行业板块展示 |
+| ETF | https://dpyt.org/a/etf | 股票型 ETF，按规模排列，可按溢价率看颜色 |
+| 可转债 | https://dpyt.org/a/cb | 按价格区分组，带转股溢价率 |
+| 港股 | https://dpyt.org/hk | 港股全市场热力图 |
+| 美股 | https://dpyt.org/us | 美股全市场热力图 |
 
 交易时段内数据自动刷新（约 8 秒），非交易时段显示最近一个交易日的收盘快照。页面上标明数据时间和来源。
 
@@ -52,6 +53,6 @@
 
 ## 说明
 
-本仓库是大盘云图的介绍页，不含大盘云图源代码；工具本体在官网在线使用：https://laojuelv.com/tu 。kaihu/ 子目录附一个开源的佣金计算器小工具。
+本仓库是大盘云图的介绍页，不含大盘云图源代码；工具本体在官网在线使用：https://dpyt.org 。kaihu/ 子目录附一个开源的佣金计算器小工具。
 
 大盘云图仅做行情数据展示，标注来源与延迟，不构成任何投资建议。行情数据存在延迟，请以交易所和券商行情为准。
